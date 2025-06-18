@@ -128,18 +128,18 @@ def test():
     prop = "EMAX AVAN BLUR"
     prop_pitch = 1.9
     '''
-    '''
+    
     prop_size = "2.5" #2 лопасти
     prop = "Gemfan 65mm-2"
     prop_pitch = 1.3
-    '''
     
+    '''
     prop_size = "2" #белый мелкий
     prop = "AVAN MICRO 2x2.2x4"
     prop_pitch = 2.2
-    
+    '''
     esc = "JHEMCU EM40A 4in1 ESC"
-    motor = "Rcinpower GTS V2 1204 8000KV"
+    motor = "Rcinpower GTS V2 1202.5 11500KV"
     fields = ['motor','esc name','prop size','prop name', 'throttle', 'current', 'voltage', 'thrust', 'temperature', 'rpm', 'power', 'efficiency']
     data_to_csv = list()
     filename = "records.csv"
@@ -167,7 +167,7 @@ def test():
         #write format <motor name>,<ESC name>,<prop size>,<prop name>,<throttle>, <current>, <voltage>, <thrust>, <temperature>, <rpm>
         data_to_csv.append(data)
         line = ser.readline().decode().strip()
-
+    print("Received:", ser.readline().decode().strip())
     # writing to csv file
     with open(filename, 'a', newline='') as csvfile:
         # creating a csv writer object

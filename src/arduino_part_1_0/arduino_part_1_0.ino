@@ -20,7 +20,7 @@
 
 
 int temp = 0;
-int max_current = -11.5;
+int max_current = 9.5;
 MAX6675 thermocouple(thermoCLK, thermoCS, thermoDO);
 
 Servo ESC;     // create servo object to control the ESC
@@ -37,7 +37,7 @@ int time;
 int timer_step = 1500; //time for loadsell to take one value
 
 int speed = 0;
-int max_speed = 100; 
+int max_speed = 50; 
 int speed_step = 5;
 
 unsigned long rpm = 0;
@@ -159,7 +159,7 @@ void test(){
     Serial.print("\t");
     Serial.print(thrust);
     Serial.print("\t");
-    Serial.print(1);
+    Serial.print(temp);
     Serial.print("\t");
     Serial.println(rpm);
     
